@@ -1,2 +1,9 @@
 # MobileWeb_Assignment_1
-Supporting UML diagrams for assignment.
+
+Diagrams:
+- Use Case Diagram
+- Business Concept Model
+- Process Model
+- Type Model
+- Component Diagram
+- Interaction Diagram
